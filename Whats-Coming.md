@@ -1,0 +1,9 @@
+whats coming 
+
+- Unbreakable tag
+- writable book tags
+- sign tags
+*- Autofill for every slot 
+- vanilla/unobtainable toggle which restricts what’s possible.
+*- color ids
+*convert color to number
