@@ -5,5 +5,4 @@ whats coming
 - sign tags
 - Autofill for every slot 
 - vanilla/unobtainable toggle which restricts what’s possible.
-- color ids
 convert color to number
