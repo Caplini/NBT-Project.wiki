@@ -6,3 +6,4 @@ whats coming
 - Autofill for every slot 
 - vanilla/unobtainable toggle which restricts what’s possible.
 - convert color to number
+- info on item slot
